@@ -39,3 +39,8 @@ depends = ["fmt-check", "lint", "test"]
 description = "Generate a changelog for this repo (root commit → HEAD)"
 env = { ERIS_AI = "opencode run" }
 run = 'cargo run --quiet -- changelog "$(git rev-list --max-parents=0 HEAD | tail -1)" HEAD'
+
+[tasks.install]
+description = "Install the cli tool"
+env = { ERIS_AI = "opencode run" }
+run = "cargo install --path ."

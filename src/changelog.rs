@@ -10,7 +10,7 @@ use crate::git::{self, GitError};
 use crate::ir::{Ir, IrError};
 
 /// The default AI command used when the user does not pass `--ai`.
-pub const DEFAULT_AI_COMMAND: &str = "opencode -p";
+pub const DEFAULT_AI_COMMAND: &str = "opencode run";
 
 /// Errors produced while generating a changelog.
 #[derive(Debug)]

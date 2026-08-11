@@ -142,7 +142,7 @@ mod tests {
 
     #[test]
     fn tokenize_simple() {
-        assert_eq!(tokenize("opencode -p"), vec!["opencode", "-p"]);
+        assert_eq!(tokenize("opencode run"), vec!["opencode", "run"]);
     }
 
     #[test]
