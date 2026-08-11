@@ -34,3 +34,8 @@ run = "cargo clippy --all-targets --all-features -- -W clippy::pedantic -D warni
 [tasks.verify]
 description = "Run all checks: format, lint, and test"
 depends = ["fmt-check", "lint", "test"]
+
+[tasks.changelog]
+description = "Generate a changelog for this repo (root commit → HEAD)"
+env = { ERIS_AI = "opencode run" }
+run = 'cargo run --quiet -- changelog "$(git rev-list --max-parents=0 HEAD | tail -1)" HEAD'
